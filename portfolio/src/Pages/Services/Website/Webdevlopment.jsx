@@ -115,6 +115,22 @@ import satvsar1 from "../../../assets/Services/Website/satvsar/img1.png";
 import satvsar2 from "../../../assets/Services/Website/satvsar/img2.png";
 import satvsar3 from "../../../assets/Services/Website/satvsar/img3.png";
 
+
+import nisha1 from "../../../assets/Services/Website/nisha/img1.png";
+import nisha2 from "../../../assets/Services/Website/nisha/img2.png";
+import nisha3 from "../../../assets/Services/Website/nisha/img3.png";
+import nisha4 from "../../../assets/Services/Website/nisha/img4.png";
+
+
+import globster1 from "../../../assets/Services/Website/globster/img1.png";
+import globster2 from "../../../assets/Services/Website/globster/img2.png";
+import globster3 from "../../../assets/Services/Website/globster/img3.png";
+import globster4 from "../../../assets/Services/Website/globster/img4.png";
+
+import nilkanth1 from "../../../assets/Services/Website/nilkanth/img1.png";
+import nilkanth2 from "../../../assets/Services/Website/nilkanth/img2.png";
+import nilkanth3 from "../../../assets/Services/Website/nilkanth/img3.png";
+
 import CTASection from '../../../Components/Service/CTASection';
 
 const Webdevlopment = () => {
@@ -374,7 +390,41 @@ const Webdevlopment = () => {
       color: "#A7F3D0",
       buttonColor1: "#10B981",
       buttonColor2: "#065F46"
-    }
+    },
+
+    {
+      id: "direct-23",
+      title: "Nisha Hr Solutions",
+      subtitle: "Human & Resources",
+      description: "A modern lifestyle brand website with elegant visuals, smooth navigation, and a refined shopping experience.",
+      images: [nisha1, nisha2, nisha3, nisha4],
+      layout: "image-left",
+      color: "#FFD1E8",
+      buttonColor1: "#F062A8",
+      buttonColor2: "#A61E63"
+    },
+    {
+      id: "direct-24",
+      title: "Globster",
+      subtitle: "Global Trade & Commerce",
+      description: "A professional global commerce platform designed to showcase products and services with a clean, trustworthy layout.",
+      images: [globster1, globster2, globster3, globster4],
+      layout: "image-right",
+      color: "#C7E4FF",
+      buttonColor1: "#4A9BF5",
+      buttonColor2: "#1B4F9C"
+    },
+    {
+      id: "direct-25",
+      title: "Nilkanth",
+      subtitle: "Business Solutions",
+      description: "A professional corporate website built with a strong brand identity, structured content, and modern UX.",
+      images: [nilkanth1, nilkanth2, nilkanth3],
+      layout: "image-left",
+      color: "#D9F7C4",
+      buttonColor1: "#7FD14A",
+      buttonColor2: "#3E7A17"
+    },
   ];
 
   // ============================================

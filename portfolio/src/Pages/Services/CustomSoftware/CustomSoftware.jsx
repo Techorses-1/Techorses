@@ -50,6 +50,17 @@ import satvsar2 from "../../../assets/Services/custom/satvsar/img2.png";
 import satvsar3 from "../../../assets/Services/custom/satvsar/img4.png";
 import satvsar4 from "../../../assets/Services/custom/satvsar/img3.png";
 
+
+import xp1 from "../../../assets/Services/custom/xp/img1.png";
+import xp2 from "../../../assets/Services/custom/xp/img2.png";
+import xp3 from "../../../assets/Services/custom/xp/img3.png";
+
+
+import nilkanth1 from "../../../assets/Services/custom/nilkanth/img1.png";
+import nilkanth2 from "../../../assets/Services/custom/nilkanth/img2.png";
+
+
+
 // 👇 SPLIT PROJECTS INTO DIRECT (first 3) AND WHITE LABEL (last 3)
 const directProjects = [
 
@@ -125,10 +136,32 @@ const directProjects = [
     color: "#D9F99D",
     buttonColor1: "#65A30D",
     buttonColor2: "#365314"
+  },
+
+
+
+  {
+    id: "project-six",
+    title: "XP Billing",
+    subtitle: "Custom Software Solution",
+    description: "A tailored software platform built to streamline operations with a clean, intuitive interface and reliable performance.",
+    images: [xp1, xp2, xp3],
+    layout: "image-right",
+    color: "#C7E4FF",
+    buttonColor1: "#4A9BF5",
+    buttonColor2: "#1B4F9C"
+  },
+  {
+    id: "project-seven",
+    title: "Nilkanth",
+    subtitle: "Business Management System",
+    description: "A custom business management solution designed for efficiency, structured workflows, and smooth day-to-day operations.",
+    images: [nilkanth1, nilkanth2],
+    layout: "image-left",
+    color: "#D9F7C4",
+    buttonColor1: "#7FD14A",
+    buttonColor2: "#3E7A17"
   }
-
-
-
 
 ];
 
